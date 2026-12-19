@@ -19,7 +19,7 @@ php index.php
 输出：
 
 ```text
-Hello, GitHub!
+Hello, Actions!
 ```
 
 检查所有 PHP 文件的语法：
